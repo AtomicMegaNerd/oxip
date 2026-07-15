@@ -57,3 +57,8 @@ oxip --search "192.168.1.0/32"
 ```bash
 oxip --search "192.168.1.232"
 ```
+
+## LLM
+
+I am using an LLM to help me learn but not to write any code for me here. See
+[AGENTS.md](./AGENTS.md) for the specific guidance I am giving to the bots.

@@ -1,0 +1,17 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "instructions": ["AGENTS.md"],
+  "permission": {
+    "read": "allow",
+    "edit": {
+      "docs/llm_reference-*.md": "allow",
+      "docs/ideas.md": "ask",
+      "*": "deny"
+    },
+    "bash": {
+      "date": "allow",
+      "markdownlint-cli2 *": "allow",
+      "*": "ask"
+    }
+  }
+}
