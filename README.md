@@ -9,12 +9,16 @@ The primary goal for this tool to help me learn Rust. However, I also really hat
 Mac so I am scratching my own itch to build something better.
 
 - The tool will have full support for IPv4 and IPv6.
-- Use nix crates for network syscall abstractions
-- Eventually have basic theme support with hex codes in a TOML config
+- Use [nix](https://github.com/nix-rust/nix/) crate for network syscall abstractions.
+- Use [clap](https://github.com/clap-rs/clap) for cli parsing?
+- Eventually have basic theme support with hex codes in a TOML config (hello catppuccin!)
 - Work on macOS and Linux
 - Focus on readability over being comprehensive
 - Maybe a nice way to output as a table visually with borders
 - Output as JSON, and maybe nushell?
+- Release to nixpkgs
+- Also release a Docker image to Docker Hub
+- Draw a nice logo (it has to have an Ox of some kind)
 
 ## Usage
 
