@@ -1,5 +1,5 @@
 {
-  description = "oxip - Colorful network information for macOS and Linux";
+  description = "oxip - Colorful (and oxidized) network interface information on macOS and Linux";
 
   inputs = {
     nixpkgs.url = "github:nixos/nixpkgs/nixpkgs-unstable";

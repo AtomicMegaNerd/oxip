@@ -1,4 +1,4 @@
-# oxip - Colorful network information for Linux and macOS
+# oxip - Colorful (and oxidized) network interface information on macOS and Linux
 
 This is a very basic command-line utility that is a replacement for tools like `ifconfig` that has
 beautiful coloured output.
