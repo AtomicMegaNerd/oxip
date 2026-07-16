@@ -22,45 +22,37 @@ Mac so I am scratching my own itch to build something better.
 
 ## Usage
 
-### Single Interface
-
-```bash
-oxip <IFACE>
-```
-
 ### All Interfaces
 
-```text
---all
--a
-```
-
-Displays the information for a single interface on the system.
+All of these are equivalent and display all interfaces available to the command:
 
 ```bash
 oxip --all
+oxip
 ```
-
-Displays the information for a given interface.
 
 ### Search
 
-```text
---search
--s
+Displays the information for a given interface.
+
+```bash
+oxip <IFACE_NAME>
 ```
 
 #### Match against any interface in the specified Subnet
 
 ```bash
-oxip --search "192.168.1.0/32"
+oxip "192.168.1.0/32"
 ```
 
 #### Match against any interface with a specific IP
 
 ```bash
-oxip --search "192.168.1.232"
+oxip "192.168.1.232"
 ```
+
+In all cases where there is no match an error will be returned to the shell along with an error
+message.
 
 ## LLM
 
